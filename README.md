@@ -1,21 +1,46 @@
-# C++ Programming Journey 🚀
+# C++ Programming 🚀
 
-Welcome to my C++ Programming repository!
+Welcome to my C++ Programming Repository!
 
-## About Me
-I am a B.Tech Computer Science Engineering student.
+## 👨‍💻 About Me
+I am a 2nd Year B.Tech Computer Science Engineering student at JUET Guna.
+I am currently improving my programming skills and learning problem-solving.
 
-## What I am Learning
-- C++ Basics
-- Variables and Data Types
+## 📚 What I am Learning
+
+- C++ Programming
+- Object-Oriented Programming
+- Data Structures and Algorithms
+- Problem Solving
+- Database Management Systems
+
+## 📂 Repository Contents
+
+- Basic C++ Programs
 - Conditional Statements
 - Loops
 - Functions
-- Object Oriented Programming
-- Data Structures and Algorithms
+- Arrays
+- Pointers
+- Object-Oriented Programming
+- Practice Problems
 
-## My Goal
-To improve my programming and problem-solving skills.
+## 🎯 My Goals
 
-## Practice
-This repository contains my C++ practice programs and learning progress.
+- Strengthen programming fundamentals
+- Improve DSA skills
+- Solve coding problems regularly
+- Build real-world projects
+- Prepare for software development internships and placements
+
+## 🛠️ Languages & Tools
+
+- C++
+- MySQL
+- VS Code
+- Git
+- GitHub
+
+## 📈 Learning Journey
+
+Documenting my coding journey one program at a time!
