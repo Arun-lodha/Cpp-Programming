@@ -1,1 +1,23 @@
+# Compiled files
 *.exe
+*.out
+*.o
+*.obj
+
+# VS Code settings
+.vscode/
+
+# IDE files
+.idea/
+
+# Debug files
+*.pdb
+*.ilk
+
+# Temporary files
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
